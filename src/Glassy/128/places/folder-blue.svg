@@ -25,10 +25,10 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="6.6484375"
-     inkscape:cx="63.924794"
+     inkscape:zoom="6.5859375"
+     inkscape:cx="63.924081"
      inkscape:cy="64"
-     inkscape:window-width="1878"
+     inkscape:window-width="1880"
      inkscape:window-height="1052"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -60,26 +60,26 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter1"
-       x="-0.014584822"
-       y="-0.18150001"
-       width="1.0291696"
-       height="1.363">
+       x="-0.0064821431"
+       y="-0.080666669"
+       width="1.0129643"
+       height="1.1613333">
       <feGaussianBlur
          inkscape:collect="always"
-         stdDeviation="0.3403125"
+         stdDeviation="0.15125"
          id="feGaussianBlur1" />
     </filter>
     <filter
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter2"
-       x="-0.014584822"
-       y="-0.18150001"
-       width="1.0291696"
-       height="1.363">
+       x="-0.0064821431"
+       y="-0.080666669"
+       width="1.0129643"
+       height="1.1613333">
       <feGaussianBlur
          inkscape:collect="always"
-         stdDeviation="0.3403125"
+         stdDeviation="0.15125"
          id="feGaussianBlur2" />
     </filter>
     <linearGradient
@@ -106,12 +106,59 @@
          offset="1"
          id="stop2" />
     </linearGradient>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter3"
+       x="-0.040615384"
+       y="-0.058666666"
+       width="1.0812308"
+       height="1.1173333">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.44"
+         id="feGaussianBlur3" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter4"
+       x="-0.0071250002"
+       y="-0.038000001"
+       width="1.01425"
+       height="1.076">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.3325"
+         id="feGaussianBlur4" />
+    </filter>
   </defs>
   <path
      id="rect184"
      style="fill:url(#linearGradient3157);stroke-width:4"
      d="m 16,16 c -4.431996,0 -8,3.568003 -8,8 v 80 c 0,4.432 3.568004,8 8,8 h 96 c 4.432,0 8,-3.568 8,-8 V 36 c 0,-4.431996 -3.568,-8 -8,-8 H 64 l -8,-8 c -2.754764,-2.517342 -3.568004,-4 -8,-4 z"
      sodipodi:nodetypes="sccsssssccss" />
+  <path
+     id="rect184-2"
+     style="fill:#ffffff;stroke-width:4;opacity:0.15;filter:url(#filter4)"
+     d="M 16 16 C 11.568004 16 8 19.568003 8 24 L 8 25 C 8 20.568003 11.568004 17 16 17 L 48 17 C 52.431996 17 53.245236 18.482658 56 21 L 64 29 L 112 29 C 116.432 29 120 32.568004 120 37 L 120 36 C 120 31.568004 116.432 28 112 28 L 64 28 L 56 20 C 53.245236 17.482658 52.431996 16 48 16 L 16 16 z " />
+  <rect
+     style="opacity:0.35;fill:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter3)"
+     id="rect1"
+     width="26"
+     height="18"
+     x="16.056"
+     y="20"
+     ry="1"
+     transform="matrix(4,0,0,4,-52.223999,-48)" />
+  <rect
+     style="fill:#ffffff;fill-opacity:1;stroke-width:8;stroke-linecap:round;stroke-linejoin:round"
+     id="rect2"
+     width="104"
+     height="72"
+     x="11.999999"
+     y="32"
+     ry="4" />
   <path
      id="rect1043"
      style="fill:url(#linearGradient3149);stroke-width:4"

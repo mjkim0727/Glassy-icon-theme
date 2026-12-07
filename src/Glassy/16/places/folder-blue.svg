@@ -25,10 +25,10 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="53.1875"
-     inkscape:cx="7.9905993"
+     inkscape:zoom="52.6875"
+     inkscape:cx="7.9905101"
      inkscape:cy="8"
-     inkscape:window-width="1878"
+     inkscape:window-width="1880"
      inkscape:window-height="1052"
      inkscape:window-x="0"
      inkscape:window-y="0"
@@ -84,27 +84,53 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter1"
-       x="-0.0151875"
-       y="-0.1215"
-       width="1.030375"
-       height="1.243">
+       x="-0.0067500003"
+       y="-0.054000002"
+       width="1.0135"
+       height="1.108">
       <feGaussianBlur
          inkscape:collect="always"
-         stdDeviation="0.10125"
+         stdDeviation="0.045"
          id="feGaussianBlur1" />
     </filter>
     <filter
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter2"
-       x="-0.0151875"
-       y="-0.1215"
-       width="1.030375"
-       height="1.243">
+       x="-0.0067500003"
+       y="-0.054000002"
+       width="1.0135"
+       height="1.108">
       <feGaussianBlur
          inkscape:collect="always"
-         stdDeviation="0.10125"
+         stdDeviation="0.045"
          id="feGaussianBlur2" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter4"
+       x="-0.056571431"
+       y="-0.099000004"
+       width="1.1131429"
+       height="1.198">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.33"
+         id="feGaussianBlur4" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter3"
+       x="-0.0075000001"
+       y="-0.03"
+       width="1.015"
+       height="1.06">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.05"
+         id="feGaussianBlur3" />
     </filter>
   </defs>
   <path
@@ -112,6 +138,26 @@
      style="fill:url(#linearGradient3157);fill-opacity:1;stroke-width:0.5"
      d="M 1,0 C 0.4460006,0 0,0.4460004 0,1 v 13 c 0,0.554 0.4460006,1 1,1 h 14 c 0.554,0 1,-0.446 1,-1 V 3 C 16,2.4460005 15.554,2 15,2 H 8 L 7,0.5 C 6.6556545,0.1853323 6.5539995,0 6,0 Z"
      sodipodi:nodetypes="sccsssssccss" />
+  <path
+     id="rect184-0"
+     style="fill:#ffffff;fill-opacity:1;stroke-width:0.5;opacity:0.15;filter:url(#filter3)"
+     d="M 1 0 C 0.446001 0 0 0.4460004 0 1 L 0 2 C 0 1.4460004 0.446001 1 1 1 L 6 1 C 6.5539995 1 6.6556545 1.1853323 7 1.5 L 8 3 L 15 3 C 15.554 3 16 3.4460005 16 4 L 16 3 C 16 2.4460005 15.554 2 15 2 L 8 2 L 7 0.5 C 6.6556545 0.1853323 6.5539995 0 6 0 L 1 0 z " />
+  <rect
+     style="opacity:0.35;fill:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter4)"
+     id="rect3"
+     width="14"
+     height="8"
+     x="1"
+     y="3"
+     ry="0.5" />
+  <rect
+     style="fill:#ffffff;fill-opacity:1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+     id="rect4"
+     width="14"
+     height="8"
+     x="1"
+     y="3"
+     ry="0.5" />
   <path
      id="rect1043"
      style="fill:url(#linearGradient3149);fill-opacity:1;stroke-width:0.5"
