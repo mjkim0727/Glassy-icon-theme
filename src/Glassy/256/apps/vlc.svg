@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="256"
+   height="256"
+   viewBox="0 0 256 256.00002"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="vlc.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="3.2929688"
+     inkscape:cx="127.84816"
+     inkscape:cy="128"
+     inkscape:window-width="1880"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter11"
+       x="-0.012"
+       y="-0.012"
+       width="1.024"
+       height="1.024">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.14"
+         id="feGaussianBlur11" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8"
+       id="linearGradient9"
+       x1="28.929138"
+       y1="29.213366"
+       x2="23.182249"
+       y2="22.603018"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient8"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop8" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8"
+       id="linearGradient11"
+       x1="10.159828"
+       y1="2"
+       x2="16"
+       y2="16"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient10"
+       id="linearGradient11-9"
+       x1="21.856327"
+       y1="2.800431"
+       x2="21.856327"
+       y2="22.800663"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(7.9999999,0,0,7.9999999,33.11678,25.596551)" />
+    <linearGradient
+       id="linearGradient10"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffa74a;stop-opacity:1;"
+         offset="0"
+         id="stop10" />
+      <stop
+         style="stop-color:#fd7d00;stop-opacity:1;"
+         offset="1"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient4-5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop4-6" />
+      <stop
+         style="stop-color:#ffcca2;stop-opacity:1;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient3">
+      <stop
+         style="stop-color:#ff6412;stop-opacity:1;"
+         offset="0"
+         id="stop1-9" />
+      <stop
+         style="stop-color:#ffa936;stop-opacity:1;"
+         offset="1"
+         id="stop2-2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient3"
+       id="linearGradient4"
+       x1="16"
+       y1="30"
+       x2="16"
+       y2="2"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(7.9999999)" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter5"
+       x="-0.048009977"
+       y="-0.047990024"
+       width="1.09602"
+       height="1.09598">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.3999216"
+         id="feGaussianBlur5" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4-5"
+       id="linearGradient7"
+       x1="25.995924"
+       y1="6"
+       x2="25.995924"
+       y2="26.000233"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(7.9999999)" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter7"
+       x="-0.027005613"
+       y="-0.026994392"
+       width="1.0540112"
+       height="1.0539888">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.89982352"
+         id="feGaussianBlur7" />
+    </filter>
+  </defs>
+  <rect
+     style="opacity:1;fill:url(#linearGradient4);stroke-width:14"
+     id="rect1"
+     width="224"
+     height="224"
+     x="16"
+     y="16"
+     ry="48" />
+  <path
+     id="rect4-9"
+     style="opacity:0.35;fill:#000000;fill-opacity:1;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter5)"
+     d="m 16.001953,6 c -0.453997,-0.0051 -0.9177,0.07206 -1.375,0.2558594 -0.283399,0.1139 -0.497383,0.3515312 -0.583984,0.6445312 l -0.919922,3.1074214 -1.183594,3.998047 -1.183594,3.998047 H 9.5039062 c -0.403368,9.6e-5 -0.7686081,0.242915 -0.9238281,0.615235 L 6.0820312,24.615234 C 5.8076823,25.273235 6.2908093,26 7.0039062,26 H 24.996094 c 0.713137,-2.25e-4 1.196192,-0.726446 0.921875,-1.384766 l -2.498047,-5.996093 c -0.15523,-0.37231 -0.520491,-0.615135 -0.923828,-0.615235 H 21.244141 L 20.060547,14.005859 18.876953,10.007812 17.957031,6.9003906 c -0.091,-0.3101 -0.326815,-0.5570093 -0.632812,-0.6621094 C 16.901219,6.0923822 16.455953,6.005 16.001953,6 Z"
+     transform="scale(7.9999999)" />
+  <path
+     id="rect4"
+     style="fill:url(#linearGradient11-9);fill-opacity:1;stroke-width:6.00001;stroke-linecap:round;stroke-linejoin:round"
+     d="m 104.98437,80.062496 -24.640618,83.218754 -2.062506,9.29688 50.562504,22.60937 50.85937,-21.45313 -4.0625,-10.45312 -24.625,-83.218754 z" />
+  <path
+     d="m 128.01535,48.001863 c -3.63197,-0.04047 -7.3416,0.57648 -11,2.046877 -2.26719,0.911196 -3.97907,2.812255 -4.67187,5.156248 l -7.35938,24.859379 c 5.42619,3.934616 14.40389,5.874199 23.01559,5.936568 8.88912,0.06401 17.4155,-1.875209 23.01566,-5.936568 l -7.35938,-24.859379 c -0.728,-2.480792 -2.61452,-4.456077 -5.06249,-5.296876 -3.384,-1.167192 -6.94613,-1.866248 -10.57813,-1.906249 z m -32.5,64.046877 -9.468751,31.98436 c 12.870583,7.16272 27.582861,10.05716 41.953091,9.96783 14.62857,-0.091 28.91502,-3.28916 41.95316,-9.96783 l -9.46875,-31.98437 c -21.98873,8.74557 -40.48082,10.99437 -64.96875,10e-6 z m 74.4375,31.98436 5.6875,19.25 c 1.0252,3.4664 -0.40448,7.18597 -3.48438,9.07813 -12.55035,7.7039 -28.22512,11.4879 -44.15628,11.64062 -15.92955,0.152 -32.239298,-3.29704 -44.56246,-11.89062 -2.821886,-1.96904 -4.068946,-5.52797 -3.093751,-8.82813 l 5.70312,-19.25 H 76.030978 c -3.226943,7.7e-4 -6.148863,1.94332 -7.390624,4.92188 L 48.65598,196.92373 c -2.194793,5.26401 1.670223,11.07813 7.375,11.07813 h 143.9375 c 5.7051,-0.002 9.56954,-5.81158 7.375,-11.07813 L 187.3591,148.95498 c -1.24184,-2.97848 -4.16393,-4.92108 -7.39062,-4.92188 z"
+     id="path3767"
+     style="fill:url(#linearGradient7);stroke-width:8.00001"
+     sodipodi:nodetypes="ccccsccccccscccccccccccccsccccc" />
+  <g
+     id="path3767-1"
+     style="opacity:1"
+     transform="scale(2)">
+    <path
+       id="path2"
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:0.75;vector-effect:none;fill:#ffffff;stroke-linecap:round;stroke-linejoin:round;filter:url(#filter7);enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="m 64.007812,24 c -1.815986,-0.02024 -3.670798,0.288239 -5.5,1.023438 -1.133594,0.455597 -1.989537,1.406129 -2.335937,2.578124 L 52.492188,40.03125 47.757812,56.023438 43.023438,72.015625 C 49.458728,75.596985 56.814884,77.044668 64,77 71.314284,76.95452 78.457493,75.354961 84.976562,72.015625 L 80.242188,56.023438 75.507812,40.03125 71.828125,27.601562 c -0.364,-1.240396 -1.307262,-2.228037 -2.53125,-2.648437 C 67.604875,24.369529 65.823813,24.02 64.007812,24 Z m 20.96875,48.015625 2.84375,9.625 c 0.512603,1.7332 -0.202239,3.592983 -1.742187,4.539063 C 79.802949,90.031633 71.965576,91.92364 64,92 56.03522,92.076 47.88033,90.351476 41.71875,86.054688 40.307806,85.070166 39.684277,83.290705 40.171875,81.640625 l 2.851563,-9.625 h -5.007813 c -1.613472,3.84e-4 -3.074433,0.97166 -3.695313,2.460937 L 24.328125,98.460938 C 23.230729,101.09294 25.163237,104 28.015625,104 h 71.96875 c 2.852545,-9e-4 4.784745,-2.90579 3.687505,-5.539062 L 93.679688,74.476562 c -0.62092,-1.489238 -2.081965,-2.460537 -3.695313,-2.460937 z M 63.996094,25 c 1.694908,0.01867 3.370751,0.345243 4.974609,0.898438 a 1.0001,1.0001 0 0 0 0.002,0 c 0.918191,0.315369 1.623534,1.054245 1.896485,1.984374 a 1.0001,1.0001 0 0 0 0,0.002 l 3.455078,11.671875 C 71.773041,41.155485 68.007188,42.028795 64.007812,42 60.137501,41.97197 56.166197,41.078879 53.677734,39.548828 l 3.453125,-11.664062 c 0.261141,-0.883534 0.901345,-1.592515 1.75,-1.933594 C 60.58283,25.26711 62.300918,24.981107 63.996094,25 Z M 53.367188,40.597656 C 56.110751,42.185427 60.129413,42.971968 64,43 c 4.004399,0.02883 7.862223,-0.755661 10.634766,-2.396484 l 4.671875,15.785156 c -10.312557,3.959987 -19.180152,4.925596 -30.625,0.03906 z m 26.207031,16.69336 4.193359,14.162109 C 77.597777,74.465016 70.890213,75.95712 63.994141,76 57.208022,76.042188 50.312806,74.677874 44.226562,71.472656 l 4.181641,-14.121094 c 11.55345,4.887549 20.807452,3.893102 31.166016,-0.06055 z M 38.015625,73.015625 h 3.667969 l -2.470703,8.341797 c -0.608625,2.059646 0.172298,4.288592 1.933593,5.517578 6.398174,4.461777 14.747663,6.202439 22.863282,6.125 8.117615,-0.07782 16.124667,-1.998974 22.591796,-5.96875 1.920378,-1.179799 2.817221,-3.511603 2.177735,-5.673828 l -2.464844,-8.341797 h 3.669922 c 1.212138,3.01e-4 2.305552,0.728192 2.771484,1.845703 l 9.992191,23.984375 c 0.83651,2.007507 -0.58989,4.153607 -2.763675,4.154297 h -71.96875 c -2.172943,0 -3.599943,-2.14857 -2.763672,-4.154297 l 9.992188,-23.984375 c 0.465909,-1.117559 1.559188,-1.845414 2.771484,-1.845703 z" />
+  </g>
+  <g
+     id="g11"
+     style="opacity:0.75;filter:url(#filter11)"
+     transform="scale(7.9999999)">
+    <path
+       id="rect5"
+       style="opacity:1;fill:url(#linearGradient9);stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 8,2 C 4.676,2 2,4.676 2,8 v 16 c 0,3.324 2.676,6 6,6 h 16 c 3.324,0 6,-2.676 6,-6 V 8 C 30,4.676 27.324,2 24,2 Z m 0,0.25 h 16 c 3.1855,0 5.75,2.5645 5.75,5.75 v 16 c 0,3.1855 -2.5645,5.75 -5.75,5.75 H 8 C 4.8145,29.75 2.25,27.1855 2.25,24 V 8 C 2.25,4.8145 4.8145,2.25 8,2.25 Z" />
+    <path
+       id="rect6"
+       style="opacity:1;fill:url(#linearGradient11);stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="M 8,2 C 4.676,2 2,4.676 2,8 v 16 c 0,3.324 2.676,6 6,6 h 16 c 3.324,0 6,-2.676 6,-6 V 8 C 30,4.676 27.324,2 24,2 Z m 0,0.25 h 16 c 3.1855,0 5.75,2.5645 5.75,5.75 v 16 c 0,3.1855 -2.5645,5.75 -5.75,5.75 H 8 C 4.8145,29.75 2.25,27.1855 2.25,24 V 8 C 2.25,4.8145 4.8145,2.25 8,2.25 Z" />
+  </g>
+</svg>
