@@ -165,10 +165,10 @@
      d="M 0.9995,7 C 0.4472158,7 -4.9999673e-4,7.4477155 -4.9999673e-4,8 v 12 c 0,0.553998 0.44600169673,1 0.99999999673,1 h 20 c 0.553999,0 1,-0.446002 1,-1 V 8 c 0,-0.5539985 -0.446001,-1 -1,-1 z" />
   <path
      id="path3081"
-     style="opacity:0.2;mix-blend-mode:normal;fill:#ffffff;stroke-width:0.5;filter:url(#filter2)"
+     style="opacity:0.2;fill:#ffffff;stroke-width:0.5;filter:url(#filter2)"
      d="M 0.9995,7 C 0.4472164,7 -4.9999673e-4,7.447716 -4.9999673e-4,8 V 9 C -4.9999673e-4,8.447716 0.4472164,8 0.9995,8 h 20 c 0.553998,0 1,0.446002 1,1 V 8 c 0,-0.553998 -0.446002,-1 -1,-1 z" />
   <path
      id="path1016"
-     style="opacity:0.2;mix-blend-mode:normal;fill:#000000;stroke-width:0.5;filter:url(#filter1)"
+     style="opacity:0.2;fill:#000000;stroke-width:0.5;filter:url(#filter1)"
      d="m -4.9999673e-4,19 v 1 c 0,0.554 0.44600049673,1 0.99999999673,1 h 20 c 0.554,0 1,-0.446 1,-1 v -1 c 0,0.554 -0.446,1 -1,1 h -20 C 0.4455005,20 -4.9999673e-4,19.554 -4.9999673e-4,19 Z" />
 </svg>
