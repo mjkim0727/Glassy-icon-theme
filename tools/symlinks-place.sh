@@ -1,12 +1,5 @@
 #!/bin/sh
 
-ln -s user-blue-desktop.svg folder-blue-desktop.svg;
-ln -s folder-blue-download.svg folder-blue-downloads.svg;
-ln -s folder-blue-download-open.svg folder-blue-downloads-open.svg;
-ln -s folder-blue-pictures.svg folder-blue-photos.svg;
-ln -s folder-blue-pictures-open.svg folder-blue-photos-open.svg;
-ln -s folder-blue-template.svg folder-blue-templates.svg;
-ln -s folder-blue-template-open.svg folder-blue-templates-open.svg;
 ln -s user-green-desktop.svg folder-green-desktop.svg;
 ln -s folder-green-download.svg folder-green-downloads.svg;
 ln -s folder-green-download-open.svg folder-green-downloads-open.svg;
