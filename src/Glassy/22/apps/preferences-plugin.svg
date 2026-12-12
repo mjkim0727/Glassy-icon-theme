@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="22"
+   height="22"
+   viewBox="0 0 22 22.000002"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="preferences-plugin.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="26.181818"
+     inkscape:cx="10.980903"
+     inkscape:cy="11"
+     inkscape:window-width="1440"
+     inkscape:window-height="831"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient6"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#53fbff;stop-opacity:1;"
+         offset="0"
+         id="stop5" />
+      <stop
+         style="stop-color:#53fbff;stop-opacity:0;"
+         offset="1"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="11"
+       y1="21"
+       x2="11"
+       y2="1"
+       gradientUnits="userSpaceOnUse" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter14"
+       x="-0.012"
+       y="-0.012"
+       width="1.024"
+       height="1.024">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.1"
+         id="feGaussianBlur14" />
+    </filter>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6"
+       id="linearGradient9"
+       x1="20.364176"
+       y1="20.290628"
+       x2="16.459074"
+       y2="15.801898"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6"
+       id="linearGradient7"
+       x1="7.1067615"
+       y1="1"
+       x2="11"
+       y2="11"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#0082ee;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#45c7ff;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient6-5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop3" />
+      <stop
+         style="stop-color:#8ed8ff;stop-opacity:1;"
+         offset="1"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop5-5" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop6-6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6-5"
+       id="linearGradient10"
+       x1="19"
+       y1="3"
+       x2="19"
+       y2="18"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient12"
+       x1="4"
+       y1="3"
+       x2="19"
+       y2="18"
+       gradientUnits="userSpaceOnUse" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter12"
+       x="-0.048000002"
+       y="-0.048000002"
+       width="1.096"
+       height="1.096">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.3"
+         id="feGaussianBlur12" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter13"
+       x="-0.012"
+       y="-0.012"
+       width="1.024"
+       height="1.024">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.075"
+         id="feGaussianBlur13" />
+    </filter>
+  </defs>
+  <rect
+     style="opacity:1;fill:url(#linearGradient2);stroke-width:1.75;fill-opacity:1"
+     id="rect1"
+     width="20"
+     height="20"
+     x="1"
+     y="1"
+     ry="4" />
+  <path
+     d="M 10,3 C 8.892001,3 8,3.8920011 8,5.0000002 v 1 H 5.845703 C 4.822904,6.0000002 4,6.8229342 4,7.8457032 V 10 h 1 c 1.107998,0 2,0.892002 2,2 0,1.107998 -0.892002,2 -2,2 H 4 v 2.154297 C 4,17.177096 4.822934,18 5.845703,18 H 8 v -1 c 0,-1.107998 0.892002,-2 2,-2 1.107998,0 2,0.892002 2,2 v 1 h 2.154297 C 15.177096,18 16,17.177066 16,16.154297 V 14 h 1 c 1.107998,0 2,-0.892001 2,-2 0,-1.107999 -0.892002,-2 -2,-2 H 16 V 7.8457032 c 0,-1.022799 -0.822933,-1.845703 -1.845703,-1.845703 H 12 v -1 C 12,3.8920011 11.107999,3 10,3 Z"
+     style="fill:#000000;fill-opacity:1;opacity:0.35;filter:url(#filter12)"
+     id="path3401"
+     sodipodi:nodetypes="sscsscssscsscssscsscssscsscss" />
+  <path
+     d="M 10,3 C 8.892001,3 8,3.8920011 8,5.0000002 v 1 H 5.845703 C 4.822904,6.0000002 4,6.8229342 4,7.8457032 V 10 h 1 c 1.107998,0 2,0.892002 2,2 0,1.107998 -0.892002,2 -2,2 H 4 v 2.154297 C 4,17.177096 4.822934,18 5.845703,18 H 8 v -1 c 0,-1.107998 0.892002,-2 2,-2 1.107998,0 2,0.892002 2,2 v 1 h 2.154297 C 15.177096,18 16,17.177066 16,16.154297 V 14 h 1 c 1.107998,0 2,-0.892001 2,-2 0,-1.107999 -0.892002,-2 -2,-2 H 16 V 7.8457032 c 0,-1.022799 -0.822933,-1.845703 -1.845703,-1.845703 H 12 v -1 C 12,3.8920011 11.107999,3 10,3 Z"
+     style="opacity:1;fill:url(#linearGradient10);fill-opacity:1"
+     id="path3401-2"
+     sodipodi:nodetypes="sscsscssscsscssscsscssscsscss" />
+  <path
+     id="path10"
+     style="baseline-shift:baseline;display:inline;overflow:visible;opacity:0.75;vector-effect:none;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stroke:none;fill:url(#linearGradient12);fill-opacity:1;filter:url(#filter13)"
+     d="M 10 3 C 8.892001 3 8 3.8920009 8 5 L 8 6 L 5.8457031 6 C 4.8229041 6 4 6.8229341 4 7.8457031 L 4 10 L 5 10 C 6.107998 10 7 10.892002 7 12 C 7 13.107998 6.107998 14 5 14 L 4 14 L 4 16.154297 C 4 17.177096 4.8229341 18 5.8457031 18 L 8 18 L 8 17 C 8 15.892002 8.892002 15 10 15 C 11.107998 15 12 15.892002 12 17 L 12 18 L 14.154297 18 C 15.177096 18 16 17.177066 16 16.154297 L 16 14 L 17 14 C 18.107998 14 19 13.107999 19 12 C 19 10.892001 18.107998 10 17 10 L 16 10 L 16 7.8457031 C 16 6.8229041 15.177067 6 14.154297 6 L 12 6 L 12 5 C 12 3.8920009 11.107999 3 10 3 z M 10 3.5 C 10.839647 3.5 11.5 4.1603528 11.5 5 L 11.5 6 A 0.50005 0.50005 0 0 0 12 6.5 L 14.154297 6.5 C 14.908872 6.5 15.5 7.0911005 15.5 7.8457031 L 15.5 10 A 0.50005 0.50005 0 0 0 16 10.5 L 17 10.5 C 17.839646 10.5 18.5 11.160353 18.5 12 C 18.5 12.839647 17.839646 13.5 17 13.5 L 16 13.5 A 0.50005 0.50005 0 0 0 15.5 14 L 15.5 16.154297 C 15.5 16.908871 14.908899 17.5 14.154297 17.5 L 12.5 17.5 L 12.5 17 C 12.5 15.62365 11.37635 14.5 10 14.5 C 8.6236495 14.5 7.5 15.62365 7.5 17 L 7.5 17.5 L 5.8457031 17.5 C 5.0911289 17.5 4.5 16.908899 4.5 16.154297 L 4.5 14.5 L 5 14.5 C 6.3763505 14.5 7.5 13.37635 7.5 12 C 7.5 10.62365 6.3763505 9.5 5 9.5 L 4.5 9.5 L 4.5 7.8457031 C 4.5 7.0911289 5.0911008 6.5 5.8457031 6.5 L 8 6.5 A 0.50005 0.50005 0 0 0 8.5 6 L 8.5 5 C 8.5 4.1603528 9.160353 3.5 10 3.5 z " />
+  <g
+     id="g14"
+     style="opacity:0.75;filter:url(#filter14)">
+    <path
+       id="rect2"
+       style="opacity:1;fill:url(#linearGradient9);stroke-linecap:round;stroke-linejoin:round"
+       d="M 5,1 C 2.784,1 1,2.784 1,5 v 12 c 0,2.216 1.784,4 4,4 h 12 c 2.216,0 4,-1.784 4,-4 V 5 C 21,2.784 19.216,1 17,1 Z m 0,0.5 h 12 c 1.939,0 3.5,1.561 3.5,3.5 v 12 c 0,1.939 -1.561,3.5 -3.5,3.5 H 5 C 3.061,20.5 1.5,18.939 1.5,17 V 5 C 1.5,3.061 3.061,1.5 5,1.5 Z" />
+    <path
+       id="rect3"
+       style="opacity:1;fill:url(#linearGradient7);stroke-linecap:round;stroke-linejoin:round"
+       d="M 5,1 C 2.784,1 1,2.784 1,5 v 12 c 0,2.216 1.784,4 4,4 h 12 c 2.216,0 4,-1.784 4,-4 V 5 C 21,2.784 19.216,1 17,1 Z m 0,0.5 h 12 c 1.939,0 3.5,1.561 3.5,3.5 v 12 c 0,1.939 -1.561,3.5 -3.5,3.5 H 5 C 3.061,20.5 1.5,18.939 1.5,17 V 5 C 1.5,3.061 3.061,1.5 5,1.5 Z" />
+  </g>
+</svg>
