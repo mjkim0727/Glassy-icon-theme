@@ -24,11 +24,11 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="26.34375"
-     inkscape:cx="15.98102"
+     inkscape:zoom="17.8125"
+     inkscape:cx="16"
      inkscape:cy="16"
-     inkscape:window-width="1880"
-     inkscape:window-height="1052"
+     inkscape:window-width="1440"
+     inkscape:window-height="831"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -94,13 +94,13 @@
        inkscape:collect="always"
        style="color-interpolation-filters:sRGB"
        id="filter11"
-       x="-0.026997925"
-       y="-0.027002076"
-       width="1.0539958"
-       height="1.0540042">
+       x="-0.011999078"
+       y="-0.012000923"
+       width="1.0239982"
+       height="1.0240018">
       <feGaussianBlur
          inkscape:collect="always"
-         stdDeviation="0.20389618"
+         stdDeviation="0.090620523"
          id="feGaussianBlur11" />
     </filter>
     <filter
