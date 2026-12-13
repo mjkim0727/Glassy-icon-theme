@@ -27,8 +27,8 @@
      inkscape:zoom="11.875"
      inkscape:cx="24"
      inkscape:cy="24"
-     inkscape:window-width="1440"
-     inkscape:window-height="831"
+     inkscape:window-width="1920"
+     inkscape:window-height="1014"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -228,6 +228,19 @@
          offset="1"
          id="stop4" />
     </linearGradient>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter2"
+       x="-0.014181818"
+       y="-0.0104"
+       width="1.0283636"
+       height="1.0208">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.13"
+         id="feGaussianBlur2" />
+    </filter>
   </defs>
   <rect
      style="fill:#ff631d;fill-opacity:1;stroke-width:2.625;stroke-linecap:round;stroke-linejoin:round"
@@ -289,7 +302,7 @@
   </g>
   <path
      id="path2"
-     style="baseline-shift:baseline;display:inline;overflow:visible;opacity:0.5;vector-effect:none;fill:url(#linearGradient6);stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stroke:none;stroke-opacity:1"
+     style="baseline-shift:baseline;display:inline;overflow:visible;opacity:0.5;vector-effect:none;fill:url(#linearGradient6);stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000;stroke:none;stroke-opacity:1;filter:url(#filter2)"
      d="M 16 9 C 14.338 9 13 10.338 13 12 L 13 22 L 13 23 L 13 25 C 13 26.661995 14.338005 28 16 28 L 19.050781 28 C 20.11604 28.026721 20.973279 28.88396 21 29.949219 L 21 36 C 21 37.661996 22.338003 39 24 39 C 25.661997 39 27 37.661996 27 36 L 27 30 C 27 28.895431 27.895431 28 29 28 L 32 28 C 33.661994 28 35 26.661995 35 25 L 35 23 L 35 22 L 35 12 C 35 10.338 33.662 9 32 9 L 16 9 z M 16 10 L 32 10 C 33.125297 10 34 10.874703 34 12 L 34 22 L 34 23 L 34 25 C 34 26.125288 33.125287 27 32 27 L 29 27 C 27.35499 27 26 28.35499 26 30 L 26 36 C 26 37.125291 25.125292 38 24 38 C 22.874708 38 22 37.125291 22 36 L 22 29.949219 A 1.0001 1.0001 0 0 0 22 29.923828 C 21.960172 28.336036 20.663963 27.039828 19.076172 27 A 1.0001 1.0001 0 0 0 19.050781 27 L 16 27 C 14.874711 27 14 26.125289 14 25 L 14 23 L 14 22 L 14 12 C 14 10.874703 14.874703 10 16 10 z " />
   <g
      id="g6"
